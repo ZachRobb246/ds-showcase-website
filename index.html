@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DS Showcase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-brand">DS Showcase</div>
+    <ul class="nav-list">
+      <li><a href="#lists"      class="nav-link" data-page="lists">
+        <span class="nav-icon">▤</span><span class="nav-label">Lists</span></a></li>
+      <li><a href="#queuestack" class="nav-link" data-page="queuestack">
+        <span class="nav-icon">⊟</span><span class="nav-label">Queue &amp; Stack</span></a></li>
+      <li><a href="#trees"      class="nav-link" data-page="trees">
+        <span class="nav-icon">⋔</span><span class="nav-label">BST &amp; Heap</span></a></li>
+      <li><a href="#hashtables" class="nav-link" data-page="hashtables">
+        <span class="nav-icon">#</span><span class="nav-label">Hash Tables</span></a></li>
+      <li><a href="#knights"    class="nav-link" data-page="knights">
+        <span class="nav-icon">♞</span><span class="nav-label">Knight's Tour</span></a></li>
+    </ul>
+    <div class="sidebar-footer">
+      <span class="nav-sub">C++ → JS Portfolio</span>
+    </div>
+  </nav>
+
+  <main class="main-content" id="main-content">
+    <div id="page-outlet"></div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
